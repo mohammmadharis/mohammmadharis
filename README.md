@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:14b8a6&height=200&section=header&text=Mohammad%20Haris&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%E2%80%A2%20Node.js,%20PostgreSQL%20%26%20React%20%E2%80%A2%20Nagpur,%20India&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:14b8a6&height=200&section=header&text=Mohammad%20Haris&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20full-stack%20developer%20%E2%80%A2%20Node.js,%20PostgreSQL,%20Docker%20%E2%80%A2%20Nagpur&descAlignY=60&descSize=17" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Full-stack+developer+at+MessageOS;Node.js+%7C+PostgreSQL+%7C+React;Frontend%2C+APIs+and+databases;Live+inboxes%2C+bot+flows+and+AI+agents" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Backend+developer+at+MessageOS;Node.js+%7C+PostgreSQL+%7C+Redis+%7C+Docker;Containers%2C+servers+and+system+design;Multi-tenant+APIs+and+real-time+messaging" />
 </p>
 
 <p align="center">
@@ -16,46 +16,40 @@
 
 ```js
 const haris = {
-  basedIn:   "Nagpur, India",
-  role:      "Full-stack developer",
-  building:  "MessageOS — a multi-tenant WhatsApp messaging platform",
-  focus:     ["end-to-end features", "API and database design", "real-time inboxes"],
-  frontend:  ["React", "React Router", "Tailwind CSS", "Radix UI", "Ant Design"],
-  backend:   ["Node.js", "Express", "REST APIs", "Socket.IO"],
-  database:  ["PostgreSQL", "Redis"],
-  ui:        ["GSAP", "Motion", "Recharts", "React Flow"],
-  testing:   ["Jest", "React Testing Library"],
+  basedIn:  "Nagpur, India",
+  role:     "Backend-focused full-stack developer",
+  building: "MessageOS — a multi-tenant WhatsApp messaging platform",
+  focus:    ["backend architecture", "containerized services", "APIs and databases", "real-time messaging"],
+  backend:  ["Node.js", "Express", "REST APIs", "WebSockets (Socket.IO)"],
+  database: ["PostgreSQL", "Redis"],
+  infra:    ["Docker", "Docker Compose", "Nginx", "Linux servers", "GitHub Actions"],
+  frontend: ["React", "Tailwind CSS"],
 };
 ```
 
 ## 🚀 What I'm working on
 
-I build [MessageOS](https://www.messageos.io/) end to end, from the React screens to the Node.js APIs and the PostgreSQL database behind them. It's a platform where businesses run WhatsApp marketing, support and automation from one place.
+I build [MessageOS](https://www.messageos.io/), a platform where businesses run WhatsApp marketing, support and automation from one place. Most of my time goes into the backend, the database and the servers it all runs on.
 
-- 🗄️ **APIs and database**: Node.js endpoints and PostgreSQL schema behind each feature
-- 🎨 **UI redesign**: a new design system on Radix + Tailwind and a new app shell
-- 💬 **Live Inbox**: bot and AI replies show up in real time over WebSockets
-- 🤖 **Bot flow builder**: visual flows with start words, choices, pictures and handoff to a person
-- 📇 **Contacts**: CSV and Excel import with column matching and country codes
-- 🧠 **Ask AI**: an in-app assistant that answers with API endpoints, cURL and code
-- 📝 **Templates**: WhatsApp message templates drafted from the assistant's chat
+- 🗄️ **Multi-tenant data**: PostgreSQL schema design so each business's data stays separate
+- ⚙️ **APIs**: Node.js and Express services behind every screen of the app
+- 🐳 **Containers and servers**: services packaged with Docker and served through Nginx on Linux
+- 💬 **Real-time messaging**: WebSocket events that put bot and AI replies in the live inbox
+- 🤖 **Bots and AI**: the backend for the bot flow builder and the in-app AI assistant
+- 📲 **WhatsApp Cloud API**: campaigns, message templates and contact imports
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,nodejs,express,postgres,redis,jest,git,github,vscode,figma,postman&perline=8" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,js,postgres,redis,docker,nginx,linux,ubuntu,bash,githubactions,git,github,postman,react,vscode&perline=8" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat&logo=radixui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat&logo=antdesign&logoColor=white" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=black" />
-  <img src="https://img.shields.io/badge/Motion-FF0055?style=flat&logo=framer&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rive-1D1D1D?style=flat" />
-  <img src="https://img.shields.io/badge/Spline-7F56D9?style=flat" />
-  <img src="https://img.shields.io/badge/React_Flow-FF0072?style=flat" />
-  <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat" />
+  <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat&logo=openapiinitiative&logoColor=white" />
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Multi--tenant_SaaS-6D28D9?style=flat" />
+  <img src="https://img.shields.io/badge/System_design-334155?style=flat" />
   <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat&logo=whatsapp&logoColor=white" />
 </p>
 
@@ -63,42 +57,34 @@ I build [MessageOS](https://www.messageos.io/) end to end, from the React screen
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>💬 <a href="https://www.messageos.io/">MessageOS</a></h3>
-      <p>Multi-tenant WhatsApp platform for businesses: campaigns, a live team inbox, no-code bot flows, AI agents and store integrations. I work across the stack: React frontend, Node.js APIs and PostgreSQL.</p>
+      <p>Multi-tenant WhatsApp platform for businesses: campaigns, a live team inbox, no-code bot flows, AI agents and store integrations. I work on the backend, the PostgreSQL data model and the containerized services, and build the React screens on top.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white" />
         <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-0EA5E9?style=flat&logo=tailwindcss&logoColor=white" />
       </p>
       <a href="https://www.messageos.io/"><b>messageos.io →</b></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎨 MessageOS UI v2</h3>
-      <p>The new design system and app shell for MessageOS: Radix + Tailwind components and design tokens, rolled out page by page next to the old UI.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat&logo=radixui&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-0EA5E9?style=flat&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=black" />
-        <img src="https://img.shields.io/badge/Motion-FF0055?style=flat&logo=framer&logoColor=white" />
-      </p>
-    </td>
   </tr>
-  <!-- To add two more projects, remove this comment line and the one at the end of the block, then fill in:
+  <!-- To add more projects (two per row), remove this comment line and the one at the end of the block, then fill in:
   <tr>
     <td width="50%" valign="top">
       <h3>🚀 <a href="LINK">Project name</a></h3>
       <p>One or two lines on what it does.</p>
-      <p><img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" /></p>
-      <a href="LINK"><b>Live demo →</b></a>
+      <p><img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" /></p>
+      <a href="LINK"><b>Repo →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🚀 <a href="LINK">Project name</a></h3>
       <p>One or two lines on what it does.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" /></p>
-      <a href="LINK"><b>Live demo →</b></a>
+      <p><img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" /></p>
+      <a href="LINK"><b>Repo →</b></a>
     </td>
   </tr>
   -->
@@ -117,7 +103,7 @@ I build [MessageOS](https://www.messageos.io/) end to end, from the React screen
   <img alt="Contribution graph" src="https://ghchart.rshah.org/14b8a6/mohammmadharis" width="100%" />
 </p>
 
-<!-- Snake: swap it in for the contribution graph above once GitHub Actions runs on your account
+<!-- Snake: swap it in for the contribution graph above once it has been generated
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/output/github-snake-dark.svg" />
