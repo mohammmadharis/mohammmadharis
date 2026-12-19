@@ -100,17 +100,11 @@ I build [MessageOS](https://www.messageos.io/), a platform where businesses run 
 </p>
 
 <p align="center">
-  <img alt="Contribution graph" src="https://ghchart.rshah.org/14b8a6/mohammmadharis" width="100%" />
-</p>
-
-<!-- Snake: swap it in for the contribution graph above once it has been generated
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/output/github-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/output/github-snake.svg" width="100%" />
   </picture>
 </p>
--->
 
 ## 🤝 Let's connect
 
