@@ -17,6 +17,8 @@
 <!-- ═══════════════ ABOUT ═══════════════ -->
 ## 👋 About me
 
+I'm **Mohammad Haris**, a backend and full-stack developer in Nagpur, India, working at [Indtrack](https://indtrack.com/). See my portfolio at [mohammmadharis.github.io](https://mohammmadharis.github.io/).
+
 ```js
 const haris = {
   basedIn:  "Nagpur, India",
@@ -129,9 +131,7 @@ I build **[MessageOS](https://www.messageos.io/)**, a platform where businesses 
   <a href="https://mohammmadharis.github.io/"><img src="https://img.shields.io/badge/Portfolio-mohammmadharis.github.io-e24b32?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://github.com/mohammmadharis"><img src="https://img.shields.io/badge/GitHub-mohammmadharis-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.messageos.io/"><img src="https://img.shields.io/badge/See-MessageOS-a855f7?style=for-the-badge&logo=whatsapp&logoColor=white" alt="MessageOS" /></a>
-  <!-- Add your LinkedIn: replace YOUR-HANDLE and remove the comment markers
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/mharis05"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Mohammad Haris on LinkedIn" /></a>
 </p>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
