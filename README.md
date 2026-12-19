@@ -4,12 +4,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=680&lines=Backend+developer+at+MessageOS;Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB+%C2%B7+Docker;Containers%2C+servers+and+system+design;Real-time+apps+with+Socket.IO" alt="Backend developer at MessageOS" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=680&lines=Backend+developer+at+Indtrack;Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB+%C2%B7+Docker;Containers%2C+servers+and+system+design;Real-time+apps+with+Socket.IO" alt="Backend developer at Indtrack" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohammmadharis&label=Profile%20views&color=3b82f6&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/badge/Based_in-Nagpur%2C_India-14b8a6?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Nagpur, India" />
+  <a href="https://mohammmadharis.github.io/"><img src="https://img.shields.io/badge/Portfolio-mohammmadharis.github.io-e24b32?style=for-the-badge" alt="Portfolio of Mohammad Haris" /></a>
   <a href="https://www.messageos.io/"><img src="https://img.shields.io/badge/Live_site-MessageOS-a855f7?style=for-the-badge&logo=whatsapp&logoColor=white" alt="MessageOS live site" /></a>
 </p>
 
@@ -125,6 +126,7 @@ I build **[MessageOS](https://www.messageos.io/)**, a platform where businesses 
 ## 🤝 Let's connect
 
 <p align="center">
+  <a href="https://mohammmadharis.github.io/"><img src="https://img.shields.io/badge/Portfolio-mohammmadharis.github.io-e24b32?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://github.com/mohammmadharis"><img src="https://img.shields.io/badge/GitHub-mohammmadharis-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.messageos.io/"><img src="https://img.shields.io/badge/See-MessageOS-a855f7?style=for-the-badge&logo=whatsapp&logoColor=white" alt="MessageOS" /></a>
   <!-- Add your LinkedIn: replace YOUR-HANDLE and remove the comment markers
