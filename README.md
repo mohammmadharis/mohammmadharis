@@ -101,8 +101,8 @@ I build [MessageOS](https://www.messageos.io/), a platform where businesses run 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/output/github-snake-dark.svg" />
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/output/github-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/main/assets/snake-dark.svg" />
+    <img alt="Snake eating green dots that spell DEV HARIS" src="https://raw.githubusercontent.com/mohammmadharis/mohammmadharis/main/assets/snake.svg" width="100%" />
   </picture>
 </p>
 
